@@ -3,7 +3,7 @@
     <p class="number">404</p>
 
     <h1 class="page-title text-center">Page not found</h1>
-    <div class="d-flex justify-content-center">
+    <div class="d-flex flex-horizontal-center">
       <router-link to="/" class="btn btn-primary mt-15">Go back to the home page</router-link>
     </div>
   </main>

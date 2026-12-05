@@ -6,9 +6,9 @@
       <h1 class="title text-center">{{ post.title }}</h1>
       <p>{{ post.body }}</p>
     </article>
-    <hr class="my-4" />
-    <div class="d-flex justify-content-end">
-      <Button class="me-3" :route="{ name: 'edit-post', params: { id: post.id } }">Edit</Button>
+    <hr class="my-15" />
+    <div class="d-flex">
+      <Button class="mr-5" :route="{ name: 'edit-post', params: { id: post.id } }">Edit</Button>
       <Button variant="base" @click="toggleDeletePostModal()">Delete</Button>
     </div>
   </section>

@@ -33,8 +33,8 @@
       </ul>
     </nav>
 
-    <div class="welcome-box d-flex">
-      <p class="mr-5">Hello {{ fullName }}!</p>
+    <div class="welcome-box d-flex flex-vertical-center">
+      <p class="mr-10">Hello {{ fullName }}!</p>
       <Button :click="logOut">Log out</Button>
     </div>
   </header>
